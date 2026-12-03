@@ -10,6 +10,8 @@ theme = "PaperMod"
   showToc = true
   # 목차 기본으로 접어두기
   TocOpen = false
+  # 메인페이지 첫 번째 게시글의 특별 스타일 비활성화
+  disableSpecial1stPost = true
 
 [taxonomies]
   # 카테고리 활성화
